@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80">
+  <!-- Ikon awan -->
+  <path d="M200 35c0-15-12-27-27-27-10 0-19 5-23.5 13.5C146 20.5 142 20 138 20c-12 0-22 10-22 22s10 22 22 22h62c10 0 18-8 18-18s-8-18-18-18z" 
+        fill="#4A90E2"/>
+
+  <!-- Teks dengan border putih -->
+  <text x="20" y="45"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28"
+        font-weight="bold"
+        fill="#333"
+        stroke="white"
+        stroke-width="2"
+        paint-order="stroke"
+        dominant-baseline="middle">
+    Cloudytea
+  </text>
+</svg>
